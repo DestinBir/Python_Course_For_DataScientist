@@ -1,30 +1,58 @@
-# Formation : Statistique avec Python pour analystes en migration
+# Statistics with Python for Data Analysts
 
-Bienvenue dans ce dépôt GitHub qui accompagne une formation accélérée de 2 mois à raison de 2 séances par semaine, destinée aux data scientist souhaitant transférer leurs compétences vers Python pour l’analyse de données statistiques.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-## 🎯 Objectifs
-- Apprendre à manipuler les données avec Python (pandas, NumPy)
-- Implémenter les méthodes statistiques classiques : régressions, tests, analyses visuelles
-- Reproduire des analyses STATA dans l’environnement Python
-- Utiliser des bibliothèques Python comme `pandas`, `statsmodels`, `seaborn`, `scikit-learn`
+Course material for a **2-month hands-on training** for analysts and data scientists who already know statistics
+(STATA, SPSS, R or Excel) and want to move their workflow to **Python**.
 
-## 🗓️ Durée et organisation
-- **Durée :** 2 mois  
-- **Fréquence :** 2 séances/semaine  
-- **Total :** 16 séances  
-- **Support :** Notebooks interactifs Jupyter/Colab
+> 🇫🇷 The notebooks are written in **French**.
 
-## 🧰 Bibliothèques utilisées
-- `pandas`
-- `numpy`
-- `matplotlib`, `seaborn`
-- `scipy`, `statsmodels`
-- `scikit-learn` (intro)
-- `linearmodels` (optionnel, pour données panel)
+## Learning goals
 
-## 📂 Fichiers Importants
-- PROJETS [voir](project_list.md)
-- PROGRAMME [voir](timeline.md)
-- INTRO [voir](INTRO.md)
+- Manipulate and clean data with `pandas` and `NumPy`
+- Run classic statistical methods: descriptive statistics, regressions, hypothesis tests
+- Visualise data with `matplotlib` and `seaborn`
+- Reproduce STATA analyses in Python with `statsmodels`
+- Work with spatial data using `geopandas`
+- Get started with machine learning in `scikit-learn`
 
-> Formation encadrée par **Destin Biringanine** – [GitHub](https://github.com/DestinBir) | [Email](mailto:destinbiringanine@gmail.com) | [LinkedIn](https://www.linkedin.com/in/destin-biringanine-62654822b/)
+## Format
+
+**8 weeks · 2 sessions per week · interactive Jupyter / Colab notebooks**
+
+## Curriculum
+
+| Week | Sessions |
+| --- | --- |
+| 1 | Python basics · Introduction to pandas |
+| 2 | Descriptive statistics · Visualisation with matplotlib & seaborn |
+| 3 | Simple linear regression · Multiple regression |
+| 4 | Statistical tests · Correlation vs causation |
+| 5 | Logistic regression · Logistic case study |
+| 6 | Spatial data with GeoPandas · Advanced spatial analysis (DR Congo maps) |
+| 7 | Machine-learning basics · ML mini-project |
+
+See [`timeline.md`](timeline.md) for the full schedule, [`project_list.md`](project_list.md) for project ideas, and [`INTRO.md`](INTRO.md) for the course introduction.
+
+## Getting started
+
+```bash
+git clone https://github.com/DestinBir/Python_Course_For_DataScientist.git
+cd Python_Course_For_DataScientist
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Map data in `Dataset/maps/` comes from [Natural Earth](https://www.naturalearthdata.com/) (public domain).
+
+## Instructor
+
+**Destin Biringanine** — [GitHub](https://github.com/DestinBir) · [LinkedIn](https://www.linkedin.com/in/destin-biringanine-62654822b/) · [Email](mailto:destinbiringanine@gmail.com)
+
+## License
+
+[MIT](LICENSE)
